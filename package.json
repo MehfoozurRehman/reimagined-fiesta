@@ -8,14 +8,14 @@
   "scripts": {
     "format": "prettier --write .",
     "lint": "eslint . --ext .js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix",
-    "start": "node initiate && electron-vite preview",
-    "dev": "node initiate && electron-vite dev",
-    "build": "node initiate && electron-vite build",
+    "start": "electron-vite preview",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
     "postinstall": "electron-builder install-app-deps",
-    "build:unpack": "node initiate && npm run build && electron-builder --dir",
-    "build:win": "node initiate && npm run build && electron-builder --win",
-    "build:mac": "node initiate && npm run build && electron-builder --mac",
-    "build:linux": "node initiate && npm run build && electron-builder --linux"
+    "build:unpack": "npm run build && electron-builder --dir",
+    "build:win": "npm run build && electron-builder --win",
+    "build:mac": "npm run build && electron-builder --mac",
+    "build:linux": "npm run build && electron-builder --linux"
   },
   "dependencies": {
     "@electron-toolkit/preload": "^3.0.2",
