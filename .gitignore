@@ -5,5 +5,5 @@ out
 *.log*
 .gitignore
 
-.env*
 !.env.example
+config.bat
